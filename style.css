@@ -1,0 +1,62 @@
+/* TODO: design your profile with CSS */
+body {
+  font-family: "Roboto", sans-serif;
+  color: #575F7D;
+  background-color: #F7F9FC;
+}
+
+.card-white {
+  background: white;                         /* White background */
+  padding: 30px;                             /* Internal space */
+  border-radius: 4px;                        /* Small radius */
+  box-shadow: 0 10px 30px rgba(0,0,0,.1);    /* Light shadow */
+  width: 700px;
+  margin: 20px auto;
+  text-align: center;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 900;
+}
+
+#avatar {
+  width: 100px;
+  border-radius: 50%;
+}
+
+#introduction {
+  margin-bottom: 40px;
+}
+
+#btn-blue {
+  background-color: #6B72E1;
+  padding: 15px 20px;
+  color: white;
+  text-decoration: none;
+  font-weight: 800;
+  border-radius: 4px;
+  margin: 40px;
+}
+
+#btn-blue:hover {
+  background-color: black;
+}
+
+h2 {
+  color: #7ECE90;
+  font-size: 20px;
+}
+
+.social-links a {
+  color: lightgrey;
+  font-size: 40px;
+}
+
+.social-links a:hover {
+  color: black;
+}
+
+.visually-hidden {
+  display: none;
+}
